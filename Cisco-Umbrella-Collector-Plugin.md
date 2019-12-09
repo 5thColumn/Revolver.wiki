@@ -16,3 +16,7 @@ This plugin will gather all logs from your Cisco Umbrella account, which will co
 10. Insert the values you received in step #7 into the correct fields, then click the Configure button.
 11. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
 12. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
+
+**Release Notes**
+
+Current Version: 1.4
