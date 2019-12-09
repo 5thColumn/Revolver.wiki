@@ -1,6 +1,6 @@
 **Description**
 
-This plugin will listen for incoming Netflow messages from configured network devices and deliver them to BOSS.
+This plugin will listen for incoming Netflow data from configured network devices and deliver them to BOSS.
 
 **Configuration Instructions**
 
