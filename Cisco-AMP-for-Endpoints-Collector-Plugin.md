@@ -15,3 +15,6 @@ This plugin will gather all events in real-time from your endpoints that are pro
 9. Insert the tokens you received in step #6 into the correct fields, then click the Configure button.
 10. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
 11. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
+
+**Release Notes**
+Current Version: 1.3
