@@ -1,6 +1,6 @@
 **Description**
 
-This plugin will gather statistics from your Cisco ESA appliance on an hourly basis.
+This plugin will gather statistics from your Cisco ESA appliance on an hourly basis and deliver them to BOSS.
 
 **Configuration Instructions**
 
