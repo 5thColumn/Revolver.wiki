@@ -5,3 +5,7 @@ This plugin listens for events written from an Azure EventHub instance and deliv
 **Configuration Instructions**
 
 _Pending_
+
+**Release Notes**
+
+Current Version: 1.2
