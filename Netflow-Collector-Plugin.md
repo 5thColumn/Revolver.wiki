@@ -11,3 +11,7 @@ This plugin will listen for incoming Netflow data from configured network device
 5. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
 6. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
 7. Configure your network devices to send Netflow data to Revolver on the configured listener port via UDP.
+
+**Release Notes**
+
+Current Version: 1.3
