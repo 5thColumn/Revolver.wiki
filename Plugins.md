@@ -4,4 +4,4 @@
 * [Cisco ESA Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-ESA-Collector-Plugin)
 * [Cisco Umbrella Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-Umbrella-Collector-Plugin)
 * [Netflow Collector](https://github.com/5thColumn/Revolver/wiki/Netflow-Collector-Plugin)
-* Syslog Collector
+* [Syslog Collector](https://github.com/5thColumn/Revolver/wiki/Syslog-Collector-Plugin)
