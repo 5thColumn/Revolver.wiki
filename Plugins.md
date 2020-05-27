@@ -3,5 +3,5 @@
 * [Cisco AMP for Endpoints Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-AMP-for-Endpoints-Collector-Plugin)
 * [Cisco ESA Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-ESA-Collector-Plugin)
 * [Cisco Umbrella Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-Umbrella-Collector-Plugin)
-* Netflow Collector
+* [Netflow Collector](https://github.com/5thColumn/Revolver/wiki/Netflow-Collector-Plugin)
 * Syslog Collector
