@@ -19,4 +19,4 @@ This plugin will gather all logs from your Cisco Umbrella account, which will co
 
 **Release Notes**
 
-Current Version: 1.4
+Current Version: 1.6
