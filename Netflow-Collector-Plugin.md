@@ -14,4 +14,4 @@ This plugin will listen for incoming Netflow data from configured network device
 
 **Release Notes**
 
-Current Version: 1.3
+Current Version: 1.5
