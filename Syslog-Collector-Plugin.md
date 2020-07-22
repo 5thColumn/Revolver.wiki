@@ -14,4 +14,4 @@ This plugin will listen for incoming Syslog messages from configured devices and
 
 **Release Notes**
 
-Current Version: 1.3
+Current Version: 1.5
