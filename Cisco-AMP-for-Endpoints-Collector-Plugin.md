@@ -18,4 +18,4 @@ This plugin will gather all events in real-time from your endpoints that are pro
 
 **Release Notes**
 
-Current Version: 1.3
+Current Version: 1.4
