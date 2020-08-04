@@ -14,12 +14,13 @@ This plugin will listen for incoming Syslog messages from configured devices and
 
 **Supported Syslog Sources**
 
-* SonicWall firewalls
-* Fortinet firewalls
-* Fortinet wireless devices
-* Meraki devices
-* Cisco Sourcefire (NGIPS) devices
 * Cisco ASA firewalls
+* Cisco Next-Generation IPS (NGIPS)
+* Cisco Meraki devices
+* Fortinet firewalls
+* Fortinet wireless
+* Palo Alto firewalls (traffic and threat logs)
+* SonicWall firewalls
 
 **Release Notes**
 
