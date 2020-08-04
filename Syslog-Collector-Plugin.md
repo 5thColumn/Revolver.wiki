@@ -12,7 +12,7 @@ This plugin will listen for incoming Syslog messages from configured devices and
 6. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
 7. Configure your network devices to send Syslog messages to Revolver on the configured listener port via UDP or TCP.
 
-**Supported Syslog Sources**
+**Currently Supported Syslog Sources**
 
 * Cisco ASA firewalls
 * Cisco Next-Generation IPS (NGIPS)
