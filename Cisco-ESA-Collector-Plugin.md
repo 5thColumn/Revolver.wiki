@@ -17,6 +17,9 @@ This plugin will gather log messages from your Cisco ESA appliance every 5 minut
 11. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
 12. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
 
+**General Notes**
+* Logs gathered via this plugin will be stored in the syslog index in BOSS
+
 **Release Notes**
 
 Current Version: 1.5
