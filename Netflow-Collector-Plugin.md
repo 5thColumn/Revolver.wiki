@@ -21,6 +21,9 @@ This plugin will listen for incoming Netflow data from configured network device
 * v9
 * ipfix
 
+**How to Configure Netflow Export on Network Devices**
+* [Cisco ASA firewalls](https://github.com/5thColumn/Revolver/wiki/Cisco-ASA-Firewalls---Netflow-Configuration)
+
 **Release Notes**
 
 Current Version: 1.5
