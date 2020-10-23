@@ -1,4 +1,4 @@
-**Log into the CLI as an administrator account, then execute the following:**
+**Log into the CLI with an administrator account, then execute the following:**
 ```
 asa# conf t
 
