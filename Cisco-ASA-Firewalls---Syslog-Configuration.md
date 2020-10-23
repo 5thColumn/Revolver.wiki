@@ -1,3 +1,4 @@
+```
 asa# conf t
 
 asa(config)#
@@ -14,3 +15,4 @@ logging timestamp
 asa(config)# exit
 
 asa# wr
+```
