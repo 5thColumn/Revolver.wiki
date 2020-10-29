@@ -5,10 +5,11 @@ This plugin listens for events written from an Azure EventHub instance and deliv
 **Configuration Instructions**
 
 _Revolver_
-1. Log into your Revolver instance. Go to the "Manage Plugins" page.
-2. Click the "Azure EventHub Collector" title, which will expand to show the fields required for configuration.
-3. Configure the desired port (or leave as default), then click the Configure button.
-4. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
+1. Log into your Revolver instance and navigate to **Manage Plugins**.
+2. Select the arrow next to **Azure EventHub Collector** to expand the section and see the fields required for configuration.
+3. Configure the desired port (or leave as default), then select **Configure**.
+4. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use. 
+**Note:** If you receive an error notice after configuring the plugin, select **Configure** again. If the error persists, contact the support team. 
 
 _Azure_
 1. Open an Incognito Window in Chrome (to avoid any caching issues) and log into your Azure account.
@@ -47,14 +48,14 @@ _Azure_
       * Eventhub connection: namespace: client-revolver- / event hub: evh-basic-revolver / policy: RootManageSharedAccessKey (namespace policy)
       * EventHub name: evh-basic-revolver
       * Replace index.js with the code in the section below.
-6. Click save.
-7. Click on console, and run the following (you may see warnings but they are okay to ignore): ```npm install axios```
+6. Select **Save**.
+7. Select **Console**, and run the following (you may see warnings but they are okay to ignore): ```npm install axios```
 8. Click on azfun-revolver-evh in the left panel.
 9. Click on configuration.
 10. Click on new application setting and configure with the settings below (replace a.b.c.d with the Revolver appliance IP address):
     * Name: connection_logging_endpoint
     * value: http://a.b.c.d:31500/api/v1/log
-11. Click save.
+11. Select **Save**.
 12. Click on EventHub Trigger name (EventHubTrigger) and then run the function.
 
 _index.js_
