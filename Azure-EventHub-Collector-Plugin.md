@@ -4,16 +4,13 @@ This plugin listens for events written from an Azure EventHub instance and deliv
 
 **Configuration Instructions**
 
-_Revolver_
 1. Log into your Revolver instance and navigate to **Manage Plugins**.
 2. Select the arrow next to **Azure EventHub Collector** to expand the section and see the fields required for configuration.
 3. Configure the desired port (or leave as default), then select **Configure**.
 4. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use. 
 **Note:** If you receive an error notice after configuring the plugin, select **Configure** again. If the error persists, contact the support team. 
-
-_Azure_
-1. Open an Incognito Window in Chrome (to avoid any caching issues) and log into your Azure account.
-2. Configure a Storage Account with the following details:
+5. Next, open an Incognito Window in Chrome (to avoid any caching issues) and log in to your Azure account.
+6. Configure a **Storage Account** with the following details:
    * New resource group name: sg-azpluginrevolver
    * Storage account name: azpluginrevolver
    * Location: (US) South Central US
@@ -21,7 +18,7 @@ _Azure_
    * Account kind: Storage (general purpose v1)
    * Replication: Locally-redundant storage (LRS)
    * Access tier (default): Hot
-3. Configure an EventHub Namespace with the following details:
+7. Configure an **EventHub Namespace** with the following details:
    * Name: client-revolver
    * Pricing tier: Standard (20 Consumer groups, 1000 Brokered connections)
    * Enable Kafka
@@ -29,34 +26,35 @@ _Azure_
    * Resource group: sg-azpluginrevolver
    * Location: (US) South Central US
    * Uncheck the option "Enable Auto-Inflate"
-4. Configure an EventHub with the following details:
+8. Configure an **EventHub** with the following details:
    * Name: evh-basic-revolver
    * Partition count: 2
    * Message retention: 1 day
    * Capture: off
-5. Configure the App Function with the following details:
+9. Configure the **App Function** with the following details:
    * Resource group: sg-azpluginrevolver
    * Name: azfun-client-azplugin-revolver-evh
    * Publish: code
    * Runtime stack: Node.js
    * Version: 12
    * Location: (US) South Central US
-   * Click on functions +, then In-portal, then More templates, then Finish and view templates.
-   * Click on Azure EventHub trigger
+   * Click on **functions +**, then **In-portal**, then **More templates**, then **Finish and view templates*, then select **Azure EventHub trigger** and enter:
       * Name: EventHubTrigger
       * EventHub consumer group: $Default
       * Eventhub connection: namespace: client-revolver- / event hub: evh-basic-revolver / policy: RootManageSharedAccessKey (namespace policy)
       * EventHub name: evh-basic-revolver
       * Replace index.js with the code in the section below.
-6. Select **Save**.
-7. Select **Console**, and run the following (you may see warnings but they are okay to ignore): ```npm install axios```
-8. Click on azfun-revolver-evh in the left panel.
-9. Click on configuration.
-10. Click on new application setting and configure with the settings below (replace a.b.c.d with the Revolver appliance IP address):
+10. Select **Save**.
+11. Select **Console**, and run: ```npm install axios```
+**Note:** You may see warnings during this process. It is okay to ignore them and proceed.
+12. In the left panel, select **azfun-revolver-evh**.
+13. Select **Configuration**.
+14. Select New Application Setting and configure with the settings below: 
+    * replace a.b.c.d with the Revolver appliance IP address
     * Name: connection_logging_endpoint
     * value: http://a.b.c.d:31500/api/v1/log
-11. Select **Save**.
-12. Click on EventHub Trigger name (EventHubTrigger) and then run the function.
+15. Select **Save**.
+16. Select **EventHubTrigger** and run the function.
 
 _index.js_
 ```
