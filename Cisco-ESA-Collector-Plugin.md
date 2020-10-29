@@ -15,6 +15,7 @@ This plugin will gather log messages from your Cisco ESA appliance every 5 minut
     * For the **Username** and **Password**, enter the information associated with the account with administrative privileges on your ESA appliance. 
     * For the **Syslog port**, enter the port that matches the port of your enabled Syslog plugin.
 8. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use. 
+
 **Note:** If the second notification indicates there was an error configuring the plugin, click Configure again. It should succeed this time. If the error persists, contact the support team.
 
 **General Notes**
