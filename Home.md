@@ -8,4 +8,5 @@ Welcome to the 5thColumn Revolver wiki! Use this as a guide to set up your Revol
 * [Cisco ESA Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-ESA-Collector-Plugin)
 * [Cisco Umbrella Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-Umbrella-Collector-Plugin)
 * [Netflow Collector](https://github.com/5thColumn/Revolver/wiki/Netflow-Collector-Plugin)
+* [SentinelOne Collector](https://github.com/5thColumn/Revolver/wiki/SentinelOne-Collector-Plugin)
 * [Syslog Collector](https://github.com/5thColumn/Revolver/wiki/Syslog-Collector-Plugin)
