@@ -9,7 +9,7 @@ The Netflow Collector plugin listens for incoming Netflow data from configured n
 
 To configure:
 
-1. Log into your Revolver instance and navigate to **Manage Plugins**.
+1. Log in to your Revolver instance and navigate to **Manage Plugins**.
 2. Select the arrow next to **Netflow Collector** to expand the section and see the fields required for configuration.
 3. Select a listener port (default is 2055).
 **Note:** The lowest port you can select is 2055.
