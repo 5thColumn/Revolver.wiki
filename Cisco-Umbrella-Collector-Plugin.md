@@ -1,8 +1,3 @@
-**Description**
-
-This plugin will gather all logs from your Cisco Umbrella account, which will contain all DNS queries received from your endpoints and actions taken, and deliver them to BOSS. The log gathering occurs in a batch process every ten minutes.
-
-
 The Cisco Umbrella Collector plugin gathers all logs containing all DNS queries received from your endpoints and actions taken from your Cisco Umbrella account, and delivers them to BOSS every ten minutes. To configure:
 
 1. Go to https://login.umbrella.com and log into your account.
