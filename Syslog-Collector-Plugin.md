@@ -9,8 +9,8 @@ The Syslog Collector plugin listens for incoming Syslog messages from configured
 
 To configure:
 
-1. Log in to your Revolver instance and navigate to Manage Plugins.
-2. Select the arrow next to Syslog Collector to expand the section and see the fields required for configuration.
+1. Log in to your Revolver instance and navigate to **Manage Plugins**.
+2. Select the arrow next to **Syslog Collector** to expand the section and see the fields required for configuration.
 3. Select a listener port (default is 5140).
 **Note:** The lowest port you can select is 2055 (if it's not already in use by another plugin).
 4. Select Configure.
