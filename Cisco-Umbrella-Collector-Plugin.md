@@ -3,7 +3,7 @@ The Cisco Umbrella Collector plugin gathers all logs containing all DNS queries 
 1. Go to https://login.umbrella.com and log into your account.
 2. In the menu bar, select the **Policies** dropdown then choose **All Policies**.
 3. * If you do not yet have a policy applied to All Identities, select the add new button on the top righthand corner of the screen and add a new policy that is applied to All Identities.
-* If you already have a policy applied to All Identities, you will need to edit it. To do this, select the arrow dropdown to the right of the policy name.
+   * If you already have a policy applied to All Identities, you will need to edit it. To do this, select the arrow dropdown to the right of the policy name.
 4. Click the **Advanced Settings** dropdown to expand the section.
 5. Select **Log All Requests** and then click **Save**.
 6. Next, in the menu bar, select **Admin** and choose **Log Management**.
