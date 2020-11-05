@@ -2,20 +2,29 @@
 
 This plugin will gather all logs from your Cisco Umbrella account, which will contain all DNS queries received from your endpoints and actions taken, and deliver them to BOSS. The log gathering occurs in a batch process every ten minutes.
 
-**Configuration Instructions**
 
-1. Navigate to [https://login.umbrella.com](https://login.umbrella.com) and log into your account.
-2. Click the Policies dropdown, then click "All Policies" under Management.
-3. If you have a policy already that is applied to all identities, edit it. Otherwise, create a new policy with the Add button at the top right corner, and make sure it is applied to all identities.
-4. Click the "ADVANCED SETTINGS" dropdown. Make sure "Log All Requests" is selected, then click the SAVE button.
-5. Click the Admin dropdown, then click "Log Management".
-6. Follow the steps in the Umbrella UI to create a Cisco-managed S3 storage account to log all requests to.
-7. Note down the AWS S3 Access Key ID, the AWS S3 Secret Access Key, and the AWS S3 Data Path and **store them in a secure place. If you lose the credentials you will have to generate new ones.**
-8. Log into your Revolver instance. Go to the "Manage Plugins" page.
-9. Click the "Cisco Umbrella Collector" title, which will expand to show the fields required for configuration.
-10. Insert the values you received in step #7 into the correct fields, then click the Configure button.
-11. You should see a notification appear telling you the plugin is being configured, and after about ten seconds you should see a second notification appear telling you the plugin has been configured.
-12. If the second notification indicates there was an error configuring the plugin, click the Configure button again. It should succeed this time. If it does not, contact the support team.
+The Cisco Umbrella Collector plugin gathers all logs containing all DNS queries received from your endpoints and actions taken from your Cisco Umbrella account, and delivers them to BOSS every ten minutes. To configure:
+
+1. Go to https://login.umbrella.com and log into your account.
+2. In the menu bar, select the **Policies** dropdown then choose **All Policies**.
+3. * If you do not yet have a policy applied to All Identities, select the add new button on the top righthand corner of the screen and add a new policy that is applied to All Identities.
+* If you already have a policy applied to All Identities, you will need to edit it. To do this, select the arrow dropdown to the right of the policy name.
+4. Click the **Advanced Settings** dropdown to expand the section.
+5. Select **Log All Requests** and then click **Save**.
+6. Next, in the menu bar, select **Admin** and choose **Log Management**.
+7. Select **Use a Cisco-managed Amazon S3 bucket**.
+**Note:** it does not cost anything to use Cisco-managed storage.
+8. Select a **Region** and **Retention Duration**.
+* For **Region**, select whichever location is closest to your Revolver.
+* For **Retention Duration**, the recommended setting is 30 days. However, you can select as low as 7 days.
+9. Select **Save** and then **Continue**.
+10. You will receive the AWA Access Key ID, the AWS S3 Secret Access Key, and the AWS S3 Data Path.
+**Note:** Record the keys and store them in a secure place as you will only be able to view them once. If you lose these, you will have to generate new ones.
+11. Log in to your Revolver instance and go to **Manage Plugins**.
+12. Select the drop-down next to Cisco Umbrella Collector to expand the section to see the fields required for configuration.
+13. Insert the keys (from Step 10) into the appropriate fields and select **Configure**.
+14. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use.
+* **Note:** If you receive an error notice after configuring the plugin, select Configure again. If the error persists, contact the support team.
 
 **Release Notes**
 
