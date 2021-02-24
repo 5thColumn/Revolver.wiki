@@ -16,4 +16,4 @@ The SentinelOne Collector Plugin will gather activity and threat events that hav
 
 **Release Notes**
 
-Current Version: 1.2
+Current Version: 1.0
