@@ -70,4 +70,4 @@ Ref: https://help.fortinet.com/fadc/4-5-1/olh/Content/FortiADC/handbook/log_rem
 
 **Release Notes**
 
-Current Version: 1.5
+Current Version: 1.3
