@@ -92,4 +92,4 @@ Ref: https://kb.fortinet.com/kb/documentLink.do?externalID=FD36460
 
 **Release Notes**
 
-Current Version: 1.5
+Current Version: 1.3
