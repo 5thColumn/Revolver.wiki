@@ -27,4 +27,4 @@ The Cisco Umbrella Collector plugin gathers all logs containing all DNS queries 
 
 **Release Notes**
 
-Current Version: 1.6
+Current Version: 1.5
