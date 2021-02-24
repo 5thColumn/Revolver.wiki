@@ -104,4 +104,4 @@ module.exports = async function (context, eventHubMessages) {
 
 **Release Notes**
 
-Current Version: 1.3
+Current Version: 1.2
