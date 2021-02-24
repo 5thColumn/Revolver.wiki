@@ -5,6 +5,7 @@ Welcome to the 5thColumn Revolver wiki! Use this as a guide to set up your Revol
 **Currently Available Plugins**
 * [Azure EventHub Collector](https://github.com/5thColumn/Revolver/wiki/Azure-EventHub-Collector-Plugin)
 * [Cisco AMP for Endpoints Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-AMP-for-Endpoints-Collector-Plugin)
+* [Cisco Cloud ESA Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-Cloud-ESA-Collector-Plugin)
 * [Cisco ESA Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-ESA-Collector-Plugin)
 * [Cisco Umbrella Collector](https://github.com/5thColumn/Revolver/wiki/Cisco-Umbrella-Collector-Plugin)
 * [Cylance Protect Collector](https://github.com/5thColumn/Revolver/wiki/Cylance-Collector-Plugin)
