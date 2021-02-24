@@ -1,6 +1,6 @@
 **Description**
 
-This plugin will gather log messages from your Cisco ESA appliance every 5 minutes and deliver them to BOSS.
+This plugin will gather log messages from your Cisco ESA appliance(s) every 5 minutes and deliver them to BOSS.
 
 **Configuration Instructions**
 
@@ -18,9 +18,6 @@ This plugin will gather log messages from your Cisco ESA appliance every 5 minut
 
 **Note:** If the second notification indicates there was an error configuring the plugin, click Configure again. It should succeed this time. If the error persists, contact the support team.
 
-**General Notes**
-* Logs gathered via this plugin will be stored in the syslog index in BOSS
-
 **Release Notes**
 
-Current Version: 1.5
+Current Version: v1.3.0
