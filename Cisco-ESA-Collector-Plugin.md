@@ -20,4 +20,4 @@ This plugin will gather log messages from your Cisco ESA appliance(s) every 5 mi
 
 **Release Notes**
 
-Current Version: v1.3.0
+Current Version: 1.3
