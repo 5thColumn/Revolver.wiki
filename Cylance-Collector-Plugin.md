@@ -11,7 +11,7 @@ This plugin will gather all events from your endpoints that are protected by Cyl
 5. Select the access privileges for the console data type
         # TODO: list required privileges
 6. Click Save. The credentials you will need will be displayed.
-7. Copy and paste the Application ID and Application Secret into a text editor.
+7. Copy and paste the Application ID, Application Secret, and Tenant ID into a text editor.
 8. Log into your Revolver instance and navigate to Manage Plugins.
 9. Select the arrow next to Cylance Collector to expand the section and enter the keys (from Step 7) into their respective fields.
 10. Click Configure.
