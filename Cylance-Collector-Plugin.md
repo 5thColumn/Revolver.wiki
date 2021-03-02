@@ -8,8 +8,7 @@ This plugin will gather all events from your endpoints that are protected by Cyl
 2. Select Settings, then Integrations.
 3. Click "Add Application".
 4. Enter an application name. **This must be a unique name.**
-5. Select the access privileges for the console data type
-        # TODO: list required privileges
+5. Select **all available READ access privileges** for each console data type.
 6. Click Save. The credentials you will need will be displayed.
 7. Copy and paste the Application ID, Application Secret, and Tenant ID into a text editor.
 8. Log into your Revolver instance and navigate to Manage Plugins.
