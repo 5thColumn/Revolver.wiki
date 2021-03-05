@@ -1,5 +1,5 @@
 The Syslog Collector plugin listens for incoming Syslog messages from configured devices and delivers them to BOSS. Supported Syslog Sources include:
-* Cisco ASA firewalls
+* [Cisco ASA firewalls](https://github.com/5thColumn/Revolver/wiki/Cisco-ASA-Firewalls---Syslog-Configuration)
 * Cisco Next-Generation IPS (NGIPS)
 * Cisco Meraki devices
 * Fortinet firewalls
