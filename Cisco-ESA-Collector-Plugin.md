@@ -18,6 +18,7 @@ This plugin will gather log messages from your Cisco ESA appliance(s) every 5 mi
 
 **Note:** If the second notification indicates there was an error configuring the plugin, click Configure again. It should succeed this time. If the error persists, contact the support team.
 
+___
 **Release Notes**
 
 Current Version: 1.3
