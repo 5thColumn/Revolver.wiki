@@ -25,6 +25,7 @@ The Cisco Umbrella Collector plugin gathers all logs containing all DNS queries 
 14. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use.
 **Note:** If you receive an error notice after configuring the plugin, select Configure again. If the error persists, contact the support team.
 
+___
 **Release Notes**
 
 Current Version: 1.5
