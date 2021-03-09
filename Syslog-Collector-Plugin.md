@@ -70,7 +70,7 @@ Save the configuration.
 
 Ref: https://help.fortinet.com/fadc/4-5-1/olh/Content/FortiADC/handbook/log_remote.htm
 
-#
+___
 **Release Notes**
 
 Current Version: 1.3
