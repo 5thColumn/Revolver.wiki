@@ -14,6 +14,7 @@ The SentinelOne Collector Plugin will gather activity and threat events that hav
 8. Insert the keys SentinelOne Console URL (from Step 1), API Token (from Step 3), and API Version (from Step 5) into the appropriate fields and select Configure.
 9. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use. **Note:** If you receive an error notice after configuring the plugin, select Configure again. If the error persists, contact the support team.
 
+___
 **Release Notes**
 
 Current Version: 1.0
