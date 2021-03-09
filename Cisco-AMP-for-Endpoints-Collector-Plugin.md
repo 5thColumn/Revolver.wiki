@@ -18,6 +18,7 @@ This plugin will gather all events in real-time from your endpoints that are pro
 11. You will receive a notification that the plugin is in the process of being configured. After a few moments, you will receive a second notification that the plugin has been configured and is ready for use. 
 **Note:** If the second notification indicates there was an error configuring the plugin, select **Configure** again. It should succeed this time. If it does not, contact the support team.
 
+___
 **Release Notes**
 
 Current Version: 1.3
