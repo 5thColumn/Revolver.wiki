@@ -2,8 +2,9 @@ The Syslog Collector plugin listens for incoming Syslog messages from configured
 * [Cisco ASA firewalls](https://github.com/5thColumn/Revolver/wiki/Cisco-ASA-Firewalls---Syslog-Configuration)
 * Cisco Next-Generation IPS (NGIPS)
 * Cisco Meraki devices
-* Fortinet firewalls
-* Fortinet wireless
+* Fortinet firewall
+* Fortinet switches
+* Fortinet wireless devices
 * Palo Alto firewalls (traffic and threat logs)
 * [PFSense firewalls](https://github.com/5thColumn/Revolver/wiki/PFSense-Firewalls-Syslog-Configuration)
 * SonicWall firewalls
