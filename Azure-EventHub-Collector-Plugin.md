@@ -102,6 +102,7 @@ module.exports = async function (context, eventHubMessages) {
 **Currently Supported Sources**
 * Azure Active Directory logs
 
+___
 **Release Notes**
 
 Current Version: 1.2
