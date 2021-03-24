@@ -8,3 +8,5 @@ To configure you will need to create an Azure App Registration, generate certifi
 **Note:** To set up the Azure App, you will need Azure AD Global Administration permissions and Office 365 Global Administration permissions. To learn how to set up these permissions see [Assign Azure AD roles to users](https://docs.microsoft.com/en-us/azure/active-directory/roles/manage-roles-portal) and [About Microsoft Office 365 Admin Roles](https://docs.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
 
 1. Log in to Azure Portal: [https://portal.azure.com/#home](https://portal.azure.com/#home)
+
+![App Registrations](https://github.com/5thColumn/Revolver/blob/master/assets/O365%20Collector/image-20210304-182722.png)
