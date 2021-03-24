@@ -9,4 +9,4 @@ To configure you will need to create an Azure App Registration, generate certifi
 
 1. Log in to Azure Portal: [https://portal.azure.com/#home](https://portal.azure.com/#home)
 
-![App Registrations](https://5drive.5thcolumn.net/f/d6ed7d0306c64e21bfdf/)
+![App Registrations](https://5drive.5thcolumn.net/#my-libs/lib/de76d353-257d-4af2-87d0-06b17396fce3/Revolver/O365%20Collector)
