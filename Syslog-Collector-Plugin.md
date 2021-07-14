@@ -5,6 +5,7 @@ The Syslog Collector plugin listens for incoming Syslog messages from configured
 * Fortinet firewall
 * Fortinet switches
 * Fortinet wireless devices
+* Microsoft domain controllers
 * Palo Alto firewalls (traffic and threat logs)
 * [PFSense firewalls](https://github.com/5thColumn/Revolver/wiki/PFSense-Firewalls-Syslog-Configuration)
 * SonicWall firewalls
