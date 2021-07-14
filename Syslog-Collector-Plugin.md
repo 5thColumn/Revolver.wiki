@@ -21,32 +21,6 @@ To configure:
 **Note:** If you receive an error notice after configuring the plugin, select **Configure** again. If the error persists, contact the support team.
 6. Configure your firewalls using the following as a guide:
 
-[ASA]
-
-asa# conf t
-
-asa(config)#
-
-logging host Inside a.b.c.d 17/5140
-
-! a.b.c.d is the revolver IP
-
-logging trap informationallogging enablelogging timestamp
-
-asa(config)# exit
-
-asa# wr
-
- 
-
-[FirePower]
-
-FirePower is not sending syslog to the Revolver.
-
-FMC is controlling FirePower.
-
- 
-
 [Meraki]
 
 This document is from the internet. So, if anyone has an exact configuration, please update it.
